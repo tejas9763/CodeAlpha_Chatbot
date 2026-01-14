@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Cloud Chatbot</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div class="chatbox">
+    <h2>☁️ Cloud Chatbot 🤖</h2>
+
+    <div id="chat" class="chat-area"></div>
+
+    <div class="input-area">
+        <input 
+            id="userInput" 
+            type="text" 
+            placeholder="Ask about cloud, DevOps, AWS..." 
+            onkeypress="handleEnter(event)"
+        />
+        <button onclick="sendMessage()">Send</button>
+    </div>
+</div>
+
+<script src="/static/script.js"></script>
+</body>
+</html>
+

@@ -1,0 +1,50 @@
+{
+  "bot_config": {
+    "name": "SmartBot",
+    "language": "en",
+    "default_tone": "friendly"
+  },
+
+  "intents": [
+    {
+      "intent": "greeting",
+      "patterns": ["hi", "hello", "hey", "good morning"],
+      "responses": [
+        "Hello! 👋 How can I help you today?",
+        "Hi there! What can I do for you?",
+        "Hey! Need any help?"
+      ],
+      "tone": "friendly"
+    },
+
+    {
+      "intent": "help",
+      "patterns": ["help", "support", "assist me"],
+      "responses": [
+        "Sure! Tell me what you need help with.",
+        "I’m here to help 😊 What’s the issue?",
+        "Let me know your problem."
+      ],
+      "tone": "supportive"
+    },
+
+    {
+      "intent": "thanks",
+      "patterns": ["thanks", "thank you", "thx"],
+      "responses": [
+        "You're welcome! 🙌",
+        "Happy to help!",
+        "Anytime 😊"
+      ],
+      "tone": "polite"
+    }
+  ],
+
+  "fallback": {
+    "responses": [
+      "Sorry, I didn’t understand that 😕",
+      "Can you rephrase your question?",
+      "I’m still learning. Please try again."
+    ]
+  }
+}
